@@ -1,5 +1,128 @@
 [
   {
+    "id": "google-workspace-gemini-agent-minis",
+    "title": "Google Workspace Gemini agent와 minis: 개인·팀 에이전트의 권한 구분",
+    "summary": "개인 mini에는 허용한 자료만, 팀 mini에는 별도 Workspace 계정과 팀이 공유한 자료를 제공하는 방식입니다.",
+    "type": "도구",
+    "categories": [
+      "AI 에이전트",
+      "협업 도구",
+      "개인정보 보호"
+    ],
+    "tags": [
+      "Google Workspace",
+      "Gemini",
+      "minis",
+      "권한"
+    ],
+    "status": "공식 자료 확인",
+    "importance": 5,
+    "updated": "2026-12-11",
+    "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+    "content": [
+      "Google은 Gemini agent가 Gmail·Drive 등 여러 앱에 걸친 일을 이어서 처리하고, 외부 메일이나 초대처럼 밖으로 나가는 작업은 검토와 승인을 거치는 예를 소개합니다.",
+      "개인 mini는 사용자가 허용한 도구와 파일을 대상으로 일합니다. 팀 mini는 별도 계정·메일·Drive·캘린더를 갖고, 팀이 파일이나 대화를 공유하기 전에는 개인 자료에 접근하지 않습니다."
+    ],
+    "cautions": [
+      "12월 10일 발표 기준 최초 제공 대상에는 Workspace for Education과 개인 Google One이 포함되지 않습니다. 팀 mini는 미리보기부터 제공되며, 계정별 활성화 여부는 확인하지 않았습니다.",
+      "도입을 검토한다면 공개 자료로 먼저 시험하고 관리자 정책, 에이전트에 공유된 파일, 외부 발송 승인 절차를 각각 확인하세요."
+    ],
+    "sourceEvidence": []
+  },
+  {
+    "id": "a2ui-agent-interface-protocol",
+    "title": "A2UI: 에이전트 응답을 버튼과 양식으로 보여 주는 UI 프레임워크",
+    "summary": "에이전트가 실행 코드를 내려보내는 대신, 앱이 정한 구성 요소를 구조화된 데이터로 조합합니다.",
+    "type": "GitHub",
+    "categories": [
+      "개발 워크플로우",
+      "AI 에이전트",
+      "웹 인터랙션"
+    ],
+    "tags": [
+      "A2UI",
+      "생성형 UI",
+      "JSON 스키마",
+      "위젯"
+    ],
+    "status": "공식 자료 확인",
+    "importance": 4,
+    "updated": "2026-12-11",
+    "url": "https://github.com/a2ui-project/a2ui",
+    "content": [
+      "예를 들어 에이전트가 몇 가지 조건을 제안하면, 앱은 이를 채팅 문장뿐 아니라 선택 버튼이나 양식으로 보여 줄 수 있습니다. A2UI는 화면 설명을 전송하고 앱의 렌더러가 지정된 구성 요소로 화면을 그립니다.",
+      "앱 개발자는 사용할 구성 요소와 기능 범위를 정할 수 있습니다. 같은 사용자 흐름을 웹과 모바일에 제공할 때는 각 렌더러의 지원 범위를 비교하세요."
+    ],
+    "cautions": [
+      "공개 저장소는 Apache 2.0으로 표시됩니다. 사용 중인 프로토콜 버전과 렌더러가 지원하는 기능은 도입 전에 확인하세요.",
+      "데이터 검증은 화면 표현의 범위를 제한할 뿐, 서비스의 접근 권한 점검이나 외부 작업 승인을 대신하지 않습니다."
+    ],
+    "sourceEvidence": [
+      "https://a2ui.org/"
+    ]
+  },
+  {
+    "id": "playbanana3-single-image-3d",
+    "title": "playbanana3: 이미지와 깊이 맵으로 브라우저 3D 장면 만들기",
+    "summary": "정면 이미지와 깊이 맵으로 장면을 재구성해 시점을 돌리거나 조명을 바꾸고, 표면을 GLB로 내보낼 수 있습니다.",
+    "type": "GitHub",
+    "categories": [
+      "3D 제작",
+      "이미지 생성",
+      "웹 인터랙션"
+    ],
+    "tags": [
+      "playbanana3",
+      "깊이 맵",
+      "GLB",
+      "브라우저 3D"
+    ],
+    "status": "공식 자료 확인",
+    "importance": 4,
+    "updated": "2026-12-11",
+    "url": "https://github.com/xikhar/playbanana3",
+    "content": [
+      "제작자 문서에 따르면 색상 이미지와 깊이 맵은 필수이고 노멀·분할 맵은 선택입니다. 장면의 재구성과 뷰어 실행은 브라우저에서 이뤄지며, 이미 준비된 맵을 볼 때는 모델을 부르지 않습니다.",
+      "복도나 방처럼 정면에 많은 면이 보이는 예시로 시작해 조명 방향과 시야가 바뀔 때 입체감이 어떻게 달라지는지 비교할 수 있습니다."
+    ],
+    "cautions": [
+      "한 장의 사진에서 가려진 부분은 복원되지 않아 시점을 크게 돌리면 표면이 깨질 수 있습니다. 실제 공간을 측정한 3D 모델과는 다릅니다.",
+      "저장소 코드는 MIT로 표시됩니다. 외부 모델로 맵을 만들거나 원본 이미지를 배포할 때는 각각의 이용 조건을 별도로 확인하세요. 데모 실행은 시험하지 않았습니다."
+    ],
+    "sourceEvidence": []
+  },
+  {
+    "id": "probformer-token-uncertainty",
+    "title": "ProbFormer: 이미지·영상 생성 중 불확실한 부분을 찾아 보정하는 연구",
+    "summary": "사전학습된 생성 모델에서 토큰별 불확실성을 추적해, 보정할 이미지·영상 영역을 고르는 방법입니다.",
+    "type": "논문",
+    "categories": [
+      "연구·논문",
+      "이미지·영상 생성",
+      "모델 평가"
+    ],
+    "tags": [
+      "ProbFormer",
+      "불확실성",
+      "이미지 보정",
+      "영상 보정"
+    ],
+    "status": "공식 자료 확인",
+    "importance": 3,
+    "updated": "2026-12-11",
+    "url": "https://arxiv.org/abs/2612.05810",
+    "content": [
+      "연구진은 사전학습 Transformer의 중간 상태에 토큰별 불확실성 정보를 추가해 전파합니다. 생성 모델을 다시 학습시키지 않고 이 정보를 이미지·영상 정제 및 이미지 다양화에 이용합니다.",
+      "직접 검토할 때는 같은 입력과 시드에서 기본 출력과 보정 출력을 나란히 보고, 눈에 띄는 오류가 줄었는지와 원래 구도·텍스트가 유지됐는지를 따로 확인하세요."
+    ],
+    "cautions": [
+      "arXiv 프리프린트와 저자 저장소를 확인했으며 실험을 재현하지 않았습니다. 코드의 MIT 라이선스는 SD3·FLUX·Wan 등 별도 모델의 이용 조건을 바꾸지 않습니다."
+    ],
+    "sourceEvidence": [
+      "https://github.com/Hleephilip/ProbFormer_public"
+    ]
+  },
+  {
     "id": "gemini-notebook-interactive-sites",
     "title": "Gemini Notebook: 자료를 탐색형 사이트로 만들기",
     "summary": "노트북에 넣은 자료를 바탕으로 타임라인이나 대시보드처럼 직접 조작하는 웹 페이지를 만드는 기능",
@@ -5676,7 +5799,7 @@
   {
     "id": "meta-muse-personal-agent",
     "title": "Meta Muse: 전용 보안 VM에서 일하는 개인용 AI 에이전트",
-    "summary": "Meta의 개인 에이전트 Muse는 사용자별 클라우드 VM과 브라우저로 작업을 이어 하고, 별도 Sentinel 에이전트가 외부 통신을 승인하는 구조입니다. 최근 공식 발표 기준 미국·캐나다에서 iOS·Android·웹으로 순차 제공됩니다.",
+    "summary": "사용자별 클라우드 VM에서 브라우저 작업을 이어가는 개인용 AI 에이전트입니다. 한국 App Store에서 Meta Platforms의 공식 앱과 한국어 지원을 확인할 수 있습니다.",
     "type": "서비스",
     "categories": [
       "AI 에이전트",
@@ -5692,7 +5815,7 @@
     ],
     "status": "자료 확인",
     "importance": 3,
-    "updated": "2026-10-11",
+    "updated": "2026-12-11",
     "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent",
     "content": [
       "Meta 공식 발표에 따르면 Muse는 Muse Spark 모델로 동작하는 개인 AI 에이전트입니다. Muse 앱이나 WhatsApp에서 메시지를 보내듯 일을 맡기면 브라우저를 열고 양식을 채우는 등 실제 작업을 하고, 앱을 닫은 뒤에도 긴 작업을 이어 갑니다.",
@@ -5700,14 +5823,15 @@
       "연결할 앱과 권한 범위(예: 메일 읽기만 또는 발송까지)는 사용자가 정하고 언제든 바꿀 수 있습니다. 비밀번호와 결제 수단은 Muse가 볼 수 없는 보안 저장소에 두며, 상호작용을 Meta AI 학습에 쓰지 않도록 선택할 수 있다고 밝힙니다."
     ],
     "cautions": [
-      "10/8 업데이트된 Meta 공식 발표는 제공 지역을 미국과 캐나다로 안내합니다. 국가별 실제 제공 여부는 공식 안내에서 다시 확인하며 지역 제한 우회나 제3자 설치 파일은 권하지 않습니다. 한국 출시일·가입 중단 여부는 확인하지 못했습니다.",
+      "한국 App Store에 등록된 Meta Muse의 연령 등급은 19+입니다. 설치 가능 여부와 계정별 기능·연결 범위는 다를 수 있으며, 국내 결제나 개별 커넥터 동작은 시험하지 않았습니다.",
       "개인 메일·결제 계정을 연결하기 전에 권한 범위를 최소로 시작하고, 학교·업무 계정과 학생 정보는 기관 정책을 먼저 확인하세요.",
       "같은 이름의 Meta 코딩 에이전트 Muse Code와는 다른 제품입니다."
     ],
     "sourceEvidence": [
       "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent",
       "https://security.muse.ai/",
-      "https://about.fb.com/news/2026/09/introducing-muse-small-business/"
+      "https://about.fb.com/news/2026/09/introducing-muse-small-business/",
+      "https://apps.apple.com/kr/app/id6760173601"
     ]
   },
   {
